@@ -8094,6 +8094,7 @@ AcuvimLElecAcMeter : AcElecMeter <abstract> {
     reg4109: NumberPoint? <notHaystack> {
       sp
       dis: "Demand Interval"
+      unit: Unit "min"
       modbusCurAddr: { addr: "404110", encoding: "u2" }
       modbusWriteAddr: { addr: "404110", encoding: "u2" }
     }
